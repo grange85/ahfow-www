@@ -10,6 +10,7 @@ title: Links
 
 ### Other links
 <ul>
+ <li><a href="https://www.fullofwishes.co.uk/articles/copenhagen-listening-party-27th-august-2020/">Copenhagen listening party transcript</a></li>
  <li><a href="https://aheadfullofwishes.substack.com/p/galaxie-500s-last-uk-tour">Substack: Galaxie 500's last UK tour</a></li>
   <li><a href="https://aheadfullofwishes.substack.com/">Subscribe on Substack for (free) weekly email newsletters (and more)</a></li>
   <li><a href="https://www.fullofwishes.co.uk/database/shows/upcoming.xml">Upcoming shows</a></li>
