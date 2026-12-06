@@ -17,8 +17,12 @@ title: Links
 </ul>
 
 <ul>
-    <li><a href="https://www.fullofwishes.co.uk/2024/12/17/simply-having-a-wonderful-christmastime-an-explanation/">Simply Having a Wonderful Christmastime (#SHAWC) an explanation</a>
+    <li><a href="https://www.fullofwishes.co.uk/2024/12/17/simply-having-a-wonderful-christmastime-an-explanation/">Simply Having a Wonderful Christmastime (#SHAWC) an explanation</a></li>
+    <li><a href="https://www.fullofwishes.co.uk/2023/12/24/video-dean-britta-do-you-know-how-christmas-trees-are-grown/">Video: Dean & Britta - Do You Know How Christmas Trees are Grown?</a></li>
+    <li><a href="https://www.fullofwishes.co.uk/2024/12/02/my-record-collection-r11-dean-britta-sonic-boom-a-peace-of-us/">My record collection: [202] Dean & Britta & Sonic Boom - A Peace of Us</a></li>
 </ul>
+
+
 ### Other links
 <ul>
  <li><a href="https://www.fullofwishes.co.uk/articles/copenhagen-listening-party-27th-august-2020/">Copenhagen listening party transcript</a></li>
