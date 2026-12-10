@@ -44,41 +44,41 @@ Luna stopped off in Manchester for this session on Mark Radcliffe's BBC Radio 1 
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-01-luna-intro.mp3",
   "audiocap": "Luna - intro/interview (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-02-luna-indian-summer.mp3",
   "audiocap": "Luna - Indian Summer (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
 
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-03-luna-interview.mp3",
   "audiocap": "Luna - interview (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
 
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-04-luna-lost-in-space.mp3",
   "audiocap": "Luna - Lost in Space (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
 
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-05-luna-interview.mp3",
   "audiocap": "Luna - interview (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
 
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/luna-1995-12-13-bbc-radio-1-mp3/luna-1995-12-13-mark-radcliffe-show-bbc-radio-1-manchester-uk-06-luna-23-minutes-in-brussels.mp3",
   "audiocap": "Luna - 23 Minutes in Brussels (live on BBC Radio 1, 13 December 1995",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/shows/1995/1995-12-13-luna-bbc-radio-one-manchester-uk/",
   "sourcecap": "13 December 1995 - Luna - BBC Radio One, Manchester, UK"
   } %}
 
@@ -119,12 +119,12 @@ _(first posted 15th December 2017)_
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/07-dean_and_britta/audio/dean-and-britta-sonic-boom-old-toy-trains.mp3",
   "audiocap": "Dean & Britta and Sonic Boom - Old Toy Trains (2007 remix)",
-  "sourceurl": https://www.fullofwishes.co.uk/database/dean-and-britta/dean-and-britta-releases/dean-and-britta-hes-coming-home/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/dean-and-britta/dean-and-britta-releases/dean-and-britta-hes-coming-home/",
   "sourcecap": "Chimney Rocks! Records 2007"
   } %} {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/07-dean_and_britta/audio/01-dean-and-britta-hes-coming-home.mp3",
   "audiocap": "Dean & Britta and Sonic Boom - He's Coming Home",
-  "sourceurl": https://www.fullofwishes.co.uk/database/dean-and-britta/dean-and-britta-releases/dean-and-britta-hes-coming-home/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/dean-and-britta/dean-and-britta-releases/dean-and-britta-hes-coming-home/",
   "sourcecap": "Chimney Rocks! Records 2007"
   } %}
  {% ahfowaudio {
@@ -210,7 +210,7 @@ _(first posted 24th December 2017)_
  {% ahfowaudio {
   "audiourl": "https://media.fullofwishes.co.uk/02-luna/audio/02-luna-egg-nog.mp3",
   "audiocap": "Luna - Egg Nog",
-  "sourceurl": https://www.fullofwishes.co.uk/database/luna/releases/luna-time-egg-nog/",
+  "sourceurl": "https://www.fullofwishes.co.uk/database/luna/releases/luna-time-egg-nog/",
   "sourcecap": "Luna - Egg Nog / Time "
   } %}
 {% ahfowvideo "lecT5XxPGIo" "Luna - Egg Nog" %}
