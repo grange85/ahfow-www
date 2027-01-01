@@ -5,7 +5,7 @@ date: 2025-08-18 00:00 +0000
 sitemap: true
 comments: true
 series-title: My record collection
-catno: 11/016
+catno: 12/032
 author:
   display_name: Andy
   login: admin

@@ -3,7 +3,7 @@ layout: post
 title: '[383] Luna - EP (Shock CD) '
 date: 2026-08-31 00:00 +0000
 series-title: My record collection 
-catno: 10.057
+catno: 10/057
 author:
   display_name: Andy
   login: admin

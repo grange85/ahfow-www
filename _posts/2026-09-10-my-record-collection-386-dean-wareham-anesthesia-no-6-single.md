@@ -3,7 +3,7 @@ layout: post
 title: '[386] - Dean Wareham - Anesthesia (No. 6 single)'
 date: 2026-09-10 00:00 +0000
 series-title: My record collection 
-catno:
+catno: 11/085
 author:
   display_name: Andy
   login: admin

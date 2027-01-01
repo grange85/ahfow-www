@@ -9,7 +9,7 @@ author:
   email: andy@grange85.co.uk
   url: http://www.grange85.co.uk
 image: https://media.fullofwishes.co.uk/00-misc/my-record-collection/galaxie-500-victory-garden-flexi.jpg
-catno: 11/012
+catno: 11/018
 comments: false
 categories:
 - galaxie 500
@@ -39,7 +39,7 @@ Here's Galaxie 500 playing Victory Garden in Deventer in The Netherlands while o
 "sourcecap": "15th November 1989 - Burgerweehuis, Deventer, Netherlands"
 } %}
 
- - *Catalogue Number:* AHFOW 11/012, AHFOW 05/012/01, AHFOW 05/012/02
+ - *Catalogue Number:* AHFOW 11/018, AHFOW 05/012/01, AHFOW 05/012/02
  - *Artist:* Galaxie 500 / Straitjacket Fits
  - *Title:* Victory Garden / Hail
  - *Notes:* Free with The Catalogue - October/November 1989

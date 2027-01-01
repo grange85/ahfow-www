@@ -3,7 +3,7 @@ layout: post
 title: "[280] Radio Free Steve (DVD)"
 date: 2025-08-28 00:00 +0000
 series-title: My record collection
-catno:
+catno: 13/019
 author:
   display_name: Andy
   login: admin

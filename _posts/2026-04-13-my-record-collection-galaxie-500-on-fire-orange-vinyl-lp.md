@@ -3,7 +3,7 @@ layout: post
 title: '[343] Galaxie 500 - On Fire (orange vinyl LP)'
 date: 2026-04-13 00:00 +0000
 series-title: My record collection 
-catno:
+catno: 12/042
 author:
   display_name: Andy
   login: admin

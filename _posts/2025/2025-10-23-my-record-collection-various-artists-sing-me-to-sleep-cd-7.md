@@ -4,7 +4,7 @@ title: "[296] Various artists - Sing Me to Sleep / Cinnamon Girl"
 series-title: My record collection
 catno:
 - 10/070
-- 10/035
+- 10/135
 author:
   display_name: Andy
   login: admin
@@ -51,7 +51,7 @@ Britta did contribute a song to another American Laundromat tribute album - she 
 
 &nbsp;
 
- - *Catalogue Number:* AHFOW 10/035
+ - *Catalogue Number:* AHFOW 10/135
  - *Artist:* Various artists
  - *Title:* Cinnamon Girl: Women Artists Cover Neil Young
  - *Packaging:* Jewel case

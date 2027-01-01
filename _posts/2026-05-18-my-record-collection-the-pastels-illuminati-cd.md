@@ -3,7 +3,7 @@ layout: post
 title: '[353] The Pastels - Illuminati (CD)'
 date: 2026-05-18 00:00 +0000
 series-title: My record collection
-catno:
+catno: 10/150
 author:
   display_name: Andy
   login: admin
